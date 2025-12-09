@@ -1,0 +1,27 @@
+name: manish
+description: Chatbot with purple theme, Gemini AI and Lottie animations
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  flutter_tts: ^3.6.3
+  file_picker: ^8.0.0
+  google_fonts: ^5.0.0
+  video_player: ^2.6.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/videos/narada_calm.mp4
+    - assets/videos/narada_happy.mp4
+    - assets/videos/narada_irritated.mp4
+    - assets/videos/narada_thinking.mp4
+
